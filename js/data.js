@@ -37,7 +37,7 @@ const pouches = [
   { id: "silverfloral", image: "images/pouches/silverfloral.webp", soldOut: false },
   { id: "black", image: "images/pouches/black.webp", soldOut: false },
   { id: "greenplaid", image: "images/pouches/greenplaid.webp", soldOut: false },
-  { id: "beigestripes", image: "images/pouches/beigestripes.webp", soldOut: false },
+  { id: "beigestripes", image: "images/pouches/beigestripes.webp", soldOut: true },
   { id: "blueplaid", image: "images/pouches/blueplaid.webp", soldOut: false }
 ];
 
