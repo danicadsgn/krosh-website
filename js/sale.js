@@ -19,7 +19,7 @@
         return `${number} RSD`;
     }
 
-    function priceHTML(amount, withDot) {
+    function priceHTML(amount, withDot, showBadge = true) {
         if (!active) {
             return formatPrice(amount, withDot);
         }
@@ -28,7 +28,7 @@
 
         return (
             `<span class="sale-price">` +
-            `<span class="sale-badge">-${SALE.percent}%</span>` +
+            (showBadge ? `<span class="sale-badge">-${SALE.percent}%</span>` : "") +
             `<span class="sale-values">` +
             `<s class="sale-old">${formatPrice(amount, withDot)}</s>` +
             `<span class="sale-new">${formatPrice(newAmount, withDot)}</span>` +
@@ -52,7 +52,12 @@
 
         if (!amount) return;
 
-        element.innerHTML = priceHTML(amount, text.includes("."));
+        // Na stranici za torbe srce stoji samo iznad cene torbice, ne i vrećice
+        const pricingRow = element.closest(".configurator-pricing-row");
+        const showBadge =
+            !pricingRow || pricingRow === document.querySelector(".configurator-pricing-row");
+
+        element.innerHTML = priceHTML(amount, text.includes("."), showBadge);
     });
 
     // Pokretna traka (samo tamo gde postoji mesto za nju)

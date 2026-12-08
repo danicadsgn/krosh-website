@@ -4172,16 +4172,22 @@ html body #mlb2-44241246.ml-form-embedContainer .ml-form-embedWrapper .ml-form-e
     font-weight: 700;
 }
 
-/* -15% iznad cene: beli tekst na roze, blago nakrivljen kao nalepnica */
+/* -15% iznad cene: beli tekst u roze srcu */
 .sale-price .sale-badge {
-    padding: 1px 6px;
-    border-radius: 4px;
-    background: #FF87BA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 37px;
+    padding: 0 0 6px;
+    box-sizing: border-box;
+
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 29' preserveAspectRatio='none'%3E%3Cpath fill='%23FF87BA' d='M16 29C16 29 0 19.6 0 9.2C0 4 3.9 0 8.8 0C11.9 0 14.6 1.7 16 4.3C17.4 1.7 20.1 0 23.2 0C28.1 0 32 4 32 9.2C32 19.6 16 29 16 29Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
     color: #ffffff;
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 700;
-    line-height: 1.5;
-    transform: rotate(-5deg);
+    line-height: 1;
 }
 
 /* Kad je cena u dva reda, naziv levo ide uz donji red */
