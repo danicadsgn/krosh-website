@@ -79,5 +79,16 @@
         track.append(group(), second);
         ticker.appendChild(track);
         ticker.hidden = false;
+
+        // Ista traka na vrhu otvorenog menija, da logo ostane na istom mestu
+        const mobileMenu = document.querySelector(".mobile-menu");
+
+        if (mobileMenu) {
+            const menuTicker = ticker.cloneNode(true);
+            menuTicker.removeAttribute("id");
+            menuTicker.classList.add("sale-ticker-menu");
+            menuTicker.setAttribute("aria-hidden", "true");
+            mobileMenu.prepend(menuTicker);
+        }
     }
 })();
