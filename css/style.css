@@ -4080,3 +4080,71 @@ html body #mlb2-44241246.ml-form-embedContainer .ml-form-embedWrapper .ml-form-e
         margin-top: -12px;
     }
 }
+
+/* =========================
+   SNIŽENJE — traka i cene
+========================= */
+
+.sale-ticker {
+    width: 100%;
+    overflow: hidden;
+    background: #FF87BA;
+    color: #ffffff;
+}
+
+.sale-ticker[hidden] {
+    display: none;
+}
+
+.sale-ticker-track {
+    display: flex;
+    width: max-content;
+    animation: sale-ticker-move 60s linear infinite;
+}
+
+.sale-ticker-group {
+    display: flex;
+    flex: 0 0 auto;
+}
+
+.sale-ticker-group span {
+    padding: 9px 12px;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+@keyframes sale-ticker-move {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+.sale-price {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px 6px;
+}
+
+.sale-old {
+    color: #9a9a9a;
+    font-weight: 400;
+}
+
+.sale-new {
+    color: #181818;
+    font-weight: 700;
+}
+
+.sale-badge {
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: #FF87BA;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.5;
+}

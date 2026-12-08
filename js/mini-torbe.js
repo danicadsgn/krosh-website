@@ -57,7 +57,13 @@ function updateMiniDetails() {
     miniLabel.textContent = bag.label || "";
     miniLabel.hidden = !bag.label;
 
-    miniPrice.textContent = bag.soldOut ? "Prodato" : `${miniBagPrice} RSD`;
+    if (bag.soldOut) {
+        miniPrice.textContent = "Prodato";
+    } else if (window.KroshSale) {
+        miniPrice.innerHTML = window.KroshSale.priceHTML(miniBagPrice, false);
+    } else {
+        miniPrice.textContent = `${miniBagPrice} RSD`;
+    }
 
     miniSize.textContent =
         bag.width && bag.height ? `${bag.width} × ${bag.height} cm` : "";
