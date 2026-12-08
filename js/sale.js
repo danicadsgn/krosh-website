@@ -28,7 +28,7 @@
 
         return (
             `<span class="sale-price">` +
-            (showBadge ? `<span class="sale-badge">-${SALE.percent}%</span>` : "") +
+            (showBadge ? `<img class="sale-badge" src="images/ui/sale-15.svg" alt="-${SALE.percent}%">` : "") +
             `<span class="sale-values">` +
             `<s class="sale-old">${formatPrice(amount, withDot)}</s>` +
             `<span class="sale-new">${formatPrice(newAmount, withDot)}</span>` +
