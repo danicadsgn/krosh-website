@@ -4150,30 +4150,47 @@ html body #mlb2-44241246.ml-form-embedContainer .ml-form-embedWrapper .ml-form-e
 
 .sale-price {
     display: inline-flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 4px 6px;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
 }
 
-.sale-old {
+.sale-price .sale-values {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.sale-price .sale-old {
     color: #9a9a9a;
     font-weight: 400;
 }
 
-.sale-new {
+.sale-price .sale-new {
     color: #181818;
     font-weight: 700;
 }
 
-.sale-badge {
-    padding: 1px 5px;
+/* -15% iznad cene: beli tekst na roze, blago nakrivljen kao nalepnica */
+.sale-price .sale-badge {
+    padding: 1px 6px;
     border-radius: 4px;
     background: #FF87BA;
     color: #ffffff;
     font-size: 11px;
     font-weight: 700;
     line-height: 1.5;
+    transform: rotate(-5deg);
+}
+
+/* Kad je cena u dva reda, naziv levo ide uz donji red */
+.configurator-pricing-row,
+.mini-meta,
+.scarves-selection-row,
+.charms-selection-row,
+.bookmark-card-meta {
+    align-items: flex-end;
 }
 
 /* Niži header na telefonu */

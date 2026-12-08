@@ -28,9 +28,11 @@
 
         return (
             `<span class="sale-price">` +
+            `<span class="sale-badge">-${SALE.percent}%</span>` +
+            `<span class="sale-values">` +
             `<s class="sale-old">${formatPrice(amount, withDot)}</s>` +
             `<span class="sale-new">${formatPrice(newAmount, withDot)}</span>` +
-            `<span class="sale-badge">−${SALE.percent}%</span>` +
+            `</span>` +
             `</span>`
         );
     }
