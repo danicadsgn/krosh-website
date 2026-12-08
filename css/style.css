@@ -4099,7 +4099,7 @@ html body #mlb2-44241246.ml-form-embedContainer .ml-form-embedWrapper .ml-form-e
 
 .sale-ticker-menu {
     width: auto;
-    margin: -14px -16px 14px;
+    margin: -23px -16px 23px;
 }
 
 @media (min-width: 900px) {
@@ -4197,14 +4197,14 @@ html body #mlb2-44241246.ml-form-embedContainer .ml-form-embedWrapper .ml-form-e
     .bookmarks-page,
     .aksesoari-page,
     .mobile-menu {
-        padding-top: 14px;
+        padding-top: 23px;
     }
 
     .site-header {
-        margin-bottom: 16px;
+        margin-bottom: 23px;
     }
 
     .home-intro {
-        margin-bottom: 16px;
+        margin-bottom: 22px;
     }
 }
