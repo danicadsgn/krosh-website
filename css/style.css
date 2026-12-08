@@ -4148,3 +4148,24 @@ html body #mlb2-44241246.ml-form-embedContainer .ml-form-embedWrapper .ml-form-e
     font-weight: 700;
     line-height: 1.5;
 }
+
+/* Niži header na telefonu */
+@media (max-width: 899px) {
+
+    .page,
+    .scarves-page,
+    .charms-page,
+    .bookmarks-page,
+    .aksesoari-page,
+    .mobile-menu {
+        padding-top: 14px;
+    }
+
+    .site-header {
+        margin-bottom: 16px;
+    }
+
+    .home-intro {
+        margin-bottom: 16px;
+    }
+}

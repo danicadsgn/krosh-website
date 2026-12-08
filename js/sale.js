@@ -8,7 +8,7 @@
     const SALE = {
         percent: 15,
         endsAt: new Date(2026, 11, 31, 23, 59, 59), // 31. decembar 2026.
-        tickerText: "NOVOGODIŠNJE SNIŽENJE −15% NA SVE ✦ do 31. decembra <3 ✦"
+        tickerText: "novogodišnje sniženje ✦ -15% na sve do kraja decembra ✦"
     };
 
     const active = Date.now() <= SALE.endsAt.getTime();
