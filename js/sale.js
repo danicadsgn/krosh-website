@@ -8,7 +8,7 @@
     const SALE = {
         percent: 15,
         endsAt: new Date(2026, 11, 31, 23, 59, 59), // 31. decembar 2026.
-        tickerText: "novogodišnje sniženje ✦ -15% na sve do kraja decembra ✦"
+        tickerParts: ["novogodišnje sniženje", "-15% na sve do kraja decembra"]
     };
 
     const active = Date.now() <= SALE.endsAt.getTime();
@@ -61,10 +61,19 @@
             const wrapper = document.createElement("div");
             wrapper.className = "sale-ticker-group";
 
-            for (let i = 0; i < 6; i += 1) {
+            const add = (text, className) => {
                 const item = document.createElement("span");
-                item.textContent = SALE.tickerText;
+                item.textContent = text;
+                if (className) item.className = className;
                 wrapper.appendChild(item);
+            };
+
+            // tekst, zvezdica, tekst, zvezdica... bez posebnog razmaka na spoju
+            for (let i = 0; i < 6; i += 1) {
+                SALE.tickerParts.forEach((part) => {
+                    add(part);
+                    add("✦", "sale-ticker-star");
+                });
             }
 
             return wrapper;
