@@ -6,7 +6,7 @@ const bags = [
   { id: "nude", color: "#B7A199", label: "Nude", soldOut: false },
   { id: "plum", color: "#562D49", label: "Plum", soldOut: false },
   { id: "mocha", color: "#7A6A64", label: "Mocha", swatch: "images/bag-colors/mocha.png", soldOut: false },
-  { id: "darkgreen", color: "#2E5044", label: "Dark Green", soldOut: false },
+  { id: "darkgreen", color: "#2E5044", label: "Dark Green", soldOut: true },
   { id: "peach", color: "#DE988A", label: "Peach", soldOut: false },
   { id: "darkchocolate", color: "#382820", label: "Dark Chocolate", soldOut: false },
   { id: "yellow", color: "#FEEEB8", label: "Yellow", soldOut: false },
