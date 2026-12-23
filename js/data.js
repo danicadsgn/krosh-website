@@ -3,7 +3,7 @@
 const bags = [
   { id: "black", color: "#101010", label: "Black", soldOut: false },
   { id: "silver", color: "#E0E0D7", label: "Silver", swatch: "images/bag-colors/silver.png", soldOut: true },
-  { id: "nude", color: "#B7A199", label: "Nude", soldOut: false },
+  { id: "nude", color: "#B7A199", label: "Nude", soldOut: true },
   { id: "plum", color: "#562D49", label: "Plum", soldOut: true },
   { id: "mocha", color: "#7A6A64", label: "Mocha", swatch: "images/bag-colors/mocha.png", soldOut: true },
   { id: "darkgreen", color: "#2E5044", label: "Dark Green", soldOut: true },
@@ -24,7 +24,7 @@ const bags = [
 // id mora da odgovara nazivu u images/combinations/bag-<bag>_pouch-<id>.webp
 const pouches = [
   { id: "pink", image: "images/pouches/pink.webp", soldOut: false },
-  { id: "blackwhite", image: "images/pouches/blackwhite.webp", soldOut: false },
+  { id: "blackwhite", image: "images/pouches/blackwhite.webp", soldOut: true },
   { id: "greencheck", image: "images/pouches/green.webp", soldOut: false },
   { id: "fall", image: "images/pouches/fall.webp", soldOut: false },
   { id: "beige", image: "images/pouches/beige.webp", soldOut: false },
@@ -59,7 +59,7 @@ const miniBags = [
   { id: "mini10", label: "", image: "images/mini-torbe/bags/mini10.webp", swatch: "images/mini-torbe/swatches/mini10.webp", width: 18, height: 15, soldOut: false },
   { id: "mini11", label: "", image: "images/mini-torbe/bags/mini11.webp", swatch: "images/mini-torbe/swatches/mini11.webp", width: 20, height: 18, soldOut: true },
   { id: "mini12", label: "", image: "images/mini-torbe/bags/mini12.webp", swatch: "images/mini-torbe/swatches/mini12.webp", width: 18, height: 16, soldOut: false },
-  { id: "mini13", label: "", image: "images/mini-torbe/bags/mini13.webp", swatch: "images/mini-torbe/swatches/mini13.webp", width: 19, height: 16, soldOut: false }
+  { id: "mini13", label: "", image: "images/mini-torbe/bags/mini13.webp", swatch: "images/mini-torbe/swatches/mini13.webp", width: 19, height: 16, soldOut: true }
 ];
 
 // "U akciji" fotke za mini torbe. Jedan zajednički credit ispod galerije.
