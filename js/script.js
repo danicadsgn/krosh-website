@@ -8,7 +8,7 @@ combinationImage.addEventListener("load", () => {
   previewLoader.classList.add("is-hidden");
 });
 
-let selectedBag = "nude";
+let selectedBag = "lightgrey";
 let selectedPouch = "redplaid";
 
 function getFirstAvailableItem(items) {
