@@ -7,9 +7,9 @@ const bags = [
   { id: "nude", color: "#B7A199", label: "Nude", soldOut: true },
   { id: "peach", color: "#DE988A", label: "Peach", soldOut: false },
   { id: "plum", color: "#562D49", label: "Plum", soldOut: true },
-  { id: "darkchocolate", color: "#382820", label: "Dark Chocolate", soldOut: false },
+  { id: "mocha", color: "#7A6A64", label: "Mocha", swatch: "images/bag-colors/mocha.png", soldOut: false },
   { id: "yellow", color: "#FEEEB8", label: "Yellow", soldOut: false },
-  { id: "mocha", color: "#7A6A64", label: "Mocha", swatch: "images/bag-colors/mocha.png", soldOut: true },
+  { id: "darkchocolate", color: "#382820", label: "Dark Chocolate", soldOut: true },
   { id: "maroon", color: "#56201C", label: "Maroon", soldOut: false },
   { id: "forrest", color: "#243B40", label: "Forrest", soldOut: false },
   { id: "darkgreen", color: "#2E5044", label: "Dark Green", soldOut: true },
@@ -58,7 +58,7 @@ const miniBags = [
   { id: "mini9", label: "", image: "images/mini-torbe/bags/mini9.webp", swatch: "images/mini-torbe/swatches/mini9.webp", width: 18, height: 16, soldOut: false },
   { id: "mini10", label: "", image: "images/mini-torbe/bags/mini10.webp", swatch: "images/mini-torbe/swatches/mini10.webp", width: 18, height: 15, soldOut: false },
   { id: "mini11", label: "", image: "images/mini-torbe/bags/mini11.webp", swatch: "images/mini-torbe/swatches/mini11.webp", width: 20, height: 18, soldOut: true },
-  { id: "mini12", label: "", image: "images/mini-torbe/bags/mini12.webp", swatch: "images/mini-torbe/swatches/mini12.webp", width: 18, height: 16, soldOut: false },
+  { id: "mini12", label: "", image: "images/mini-torbe/bags/mini12.webp", swatch: "images/mini-torbe/swatches/mini12.webp", width: 18, height: 16, soldOut: true },
   { id: "mini13", label: "", image: "images/mini-torbe/bags/mini13.webp", swatch: "images/mini-torbe/swatches/mini13.webp", width: 19, height: 16, soldOut: true }
 ];
 
