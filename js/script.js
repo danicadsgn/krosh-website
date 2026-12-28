@@ -8,8 +8,8 @@ combinationImage.addEventListener("load", () => {
   previewLoader.classList.add("is-hidden");
 });
 
-let selectedBag = "lightgrey";
-let selectedPouch = "redplaid";
+let selectedBag = "bronze";
+let selectedPouch = "greencheck";
 
 function getFirstAvailableItem(items) {
   return items.find((item) => !item.soldOut);
